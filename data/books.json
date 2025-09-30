@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Meditações",
+    "author": "Marco Aurélio",
+    "category": "filosofia",
+    "description": "Os pensamentos pessoais do imperador-filósofo sobre estoicismo e vida.",
+    "amazonLink": "https://amazon.com.br/meditacoes-marco-aurelio",
+    "rating": 4.8,
+    "tags": ["estoicismo", "filosofia antiga", "autoconhecimento"]
+  },
+  {
+    "id": 2,
+    "title": "O Cérebro que se Transforma",
+    "author": "Norman Doidge",
+    "category": "neurociencia",
+    "description": "Descobertas revolucionárias sobre neuroplasticidade e recuperação cerebral.",
+    "amazonLink": "https://amazon.com.br/cerebro-se-transforma-doidge",
+    "rating": 4.7,
+    "tags": ["neuroplasticidade", "neurociência", "medicina"]
+  },
+  {
+    "id": 3,
+    "title": "O Ser e o Nada",
+    "author": "Jean-Paul Sartre",
+    "category": "filosofia",
+    "description": "Obra fundamental do existencialismo francês sobre liberdade e responsabilidade.",
+    "amazonLink": "https://amazon.com.br/ser-nada-sartre",
+    "rating": 4.5,
+    "tags": ["existencialismo", "filosofia moderna", "liberdade"]
+  },
+  {
+    "id": 4,
+    "title": "Mentes Inquietas: TDAH",
+    "author": "Ana Beatriz Barbosa Silva",
+    "category": "neurociencia",
+    "description": "Guia completo sobre TDAH em crianças, adolescentes e adultos.",
+    "amazonLink": "https://amazon.com.br/mentes-inquietas-tdah",
+    "rating": 4.6,
+    "tags": ["tdah", "psiquiatria", "neurologia"]
+  },
+  {
+    "id": 5,
+    "title": "Pensar, Rápido e Devagar",
+    "author": "Daniel Kahneman",
+    "category": "neurociencia",
+    "description": "Como nossa mente funciona: sistemas de pensamento rápido e lento.",
+    "amazonLink": "https://amazon.com.br/pensar-rapido-devagar",
+    "rating": 4.9,
+    "tags": ["psicologia cognitiva", "neurociência", "comportamento"]
+  }
+]

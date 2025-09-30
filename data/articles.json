@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "A Filosofia Estoica na Era Digital",
+    "slug": "filosofia-estoica-era-digital",
+    "author": "Dr. Marcus Silva",
+    "publishedAt": "2025-01-15",
+    "tags": ["estoicismo", "filosofia", "tecnologia", "mindfulness"],
+    "category": "filosofia",
+    "excerpt": "Como os princípios estoicos podem nos ajudar a lidar com os desafios da era digital moderna.",
+    "readTime": 8,
+    "thumbnail": "filosofia-estoica.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Neuroplasticidade: Como o Cérebro se Adapta",
+    "slug": "neuroplasticidade-cerebro-adapta",
+    "author": "Dra. Ana Neurociências",
+    "publishedAt": "2025-01-10",
+    "tags": ["neuroplasticidade", "cérebro", "neurociência", "aprendizado"],
+    "category": "neurociencia",
+    "excerpt": "Descobrindo os mecanismos fascinantes da capacidade cerebral de se reorganizar e adaptar.",
+    "readTime": 12,
+    "thumbnail": "neuroplasticidade.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Existencialismo e Ansiedade Moderna",
+    "slug": "existencialismo-ansiedade-moderna",
+    "author": "Prof. Carlos Existencial",
+    "publishedAt": "2025-01-05",
+    "tags": ["existencialismo", "ansiedade", "sartre", "kierkegaard"],
+    "category": "filosofia",
+    "excerpt": "Uma análise existencialista dos transtornos de ansiedade na sociedade contemporânea.",
+    "readTime": 10,
+    "thumbnail": "existencialismo.jpg"
+  },
+  {
+    "id": 4,
+    "title": "TDAH: Mitos e Realidades Neurocientíficas",
+    "slug": "tdah-mitos-realidades",
+    "author": "Dr. Roberto Atenção",
+    "publishedAt": "2025-01-01",
+    "tags": ["tdah", "neurociência", "atenção", "diagnóstico"],
+    "category": "neurociencia",
+    "excerpt": "Desmistificando o TDAH através de evidências científicas e pesquisas recentes.",
+    "readTime": 15,
+    "thumbnail": "tdah-cerebro.jpg"
+  }
+]
